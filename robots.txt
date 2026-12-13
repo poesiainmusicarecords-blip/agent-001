@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poesiainmusicarecords-blip.github.io/agent-001/sitemap.xml
