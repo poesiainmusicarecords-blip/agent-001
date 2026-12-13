@@ -85,7 +85,7 @@
       <li><label><input type="checkbox"> Il link è quello ufficiale? Non clicco: apro io l'app o digito l'indirizzo del sito vero.</label></li>
       <li><label><input type="checkbox"> Mi chiedono codici o password? Nessun servizio serio li chiede: chiudo e verifico da solo.</label></li>
     </ul>
-    <p id="counter" aria-live="polite"></p>
+    <p id="progress">Controlli completati: 0 su 5</p>
 
     <h2>Se hai già cliccato o pagato</h2>
     <p class="warning"><strong>Agisci subito, in quest'ordine:</strong> 1) blocca la carta dall'app della banca o con il numero verde sul retro e chiedine una nuova; 2) cambia le password importanti da un dispositivo sicuro; 3) conserva screenshot, numeri e movimenti; 4) segnala o denuncia alla Polizia Postale su <a href="https://www.commissariatodips.it">commissariatodips.it</a>. In pericolo immediato chiama il 112.</p>
@@ -121,7 +121,7 @@
     function update() {
       var done = 0;
       boxes.forEach(function (b) { if (b.checked) done++; });
-      progress.textContent = 'Controlli completati: ' + done + ' su ' + boxes.length + (done === boxes.length ? ' — ottimo, hai gestito la chiamata con calma.' : '');
+      progress.textContent = 'Controlli completati: ' + done + ' su ' + boxes.length + (done === boxes.length ? ' — ottimo, hai fatto il controllo con calma.' : '');
     }
     boxes.forEach(function (b) { b.addEventListener('change', update); });
   </script>
